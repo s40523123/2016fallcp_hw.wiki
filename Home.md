@@ -1,4 +1,4 @@
-data3 = open("w6_group").read()
+1.data3 = open("w6_group").read()
 #data3 = open("w6_list").read()
 #print(data3)
 group = data3.splitlines()
