@@ -1,6 +1,6 @@
 1.從近端開啟mini2016fall→start
 
-2.轉換資料夾至tmpcd tmp
+2.轉換資料夾至tmp：cd tmp
 
 3.cd hw(若無此資料夾則創建)
 
