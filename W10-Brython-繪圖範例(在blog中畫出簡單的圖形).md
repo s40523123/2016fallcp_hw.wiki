@@ -7,7 +7,8 @@ Tags: Brython
 Author: yen
 
 以下為20161118上課內容:
-    繪圖流程, 導入程式庫, 啟動, 然後引用各種模組開始繪圖
+    
+繪圖流程, 導入程式庫, 啟動, 然後引用各種模組開始繪圖
     <!-- 導入 Brython 標準程式庫 -->
     <script type="text/javascript" 
         src="https://cdn.rawgit.com/brython-dev/brython/master/www/src/brython_dist.js">
