@@ -20,6 +20,8 @@
 
 11.改版ALL資料：git add -A
 
-12.推回：git push origin gh-pages
+12.給予改版名稱：git commit -m "名稱"
 
-13.finish
+13.推回：git push origin gh-pages
+
+14.finish
